@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://github.com/mzdwxz/xspot/releases"><img src="https://spotx-official.github.io/images/logos/logo.png" /></a>
+  <a href="https://github.com/mzdwxz/xspot/releases"><img src="https://raw.githubusercontent.com/mzdwxz/xspot/main/.github/Pic/logo.png" /></a>
 </p>
 
 <h2> 
